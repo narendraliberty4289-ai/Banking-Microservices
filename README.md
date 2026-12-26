@@ -235,5 +235,5 @@ Single Swagger UI showing APIs from all microservices via the API Gateway
 ## 👨‍💻 Author
 
 Chandramani Nishad
-- LinkedIn: https://www.linkedin.com/in/chandramani-nishad/
-- GitHub: https://github.com/Nchandramani
+- LinkedIn: https://www.linkedin.com/in/narendra-p-233522450/
+- GitHub: https://github.com/narendraliberty4289-ai
