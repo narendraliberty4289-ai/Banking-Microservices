@@ -88,7 +88,7 @@ https://www.loom.com/share/5ec12177f32143d18c7ee0426b9a4085
 
 ```bash
 # Clone the repository
-git clone https://github.com/Nchandramani/Banking-Microservices.git
+git clone https://github.com/narendraliberty4289-ai/Banking-Microservices
 cd banking-microservices
 
 # Build all services
